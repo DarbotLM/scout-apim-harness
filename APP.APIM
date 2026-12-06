@@ -1,0 +1,99 @@
+{
+  "$schema": "urn:app.apim:manifest:1",
+  "protocol": "APP.APIM",
+  "version": "1.0.0",
+  "managedBy": "APP.APIM",
+  "planet": {
+    "id": "app:planet:dc86c55c8ccdeb61c559fc6e",
+    "repository": "dayour/scout-apim-harness",
+    "revision": "0749c395e259d62ee5bb711945ec439bfb6d3a71"
+  },
+  "app": {
+    "kind": "self-hosted-app-and-api-gateway",
+    "basePath": "/app.apim/v1",
+    "interface": "/app.apim",
+    "discovery": "/.well-known/app.apim"
+  },
+  "team": {
+    "darbot": {
+      "id": "app:planet:dc86c55c8ccdeb61c559fc6e:darbot",
+      "name": "Darbot",
+      "identity": "OG Agent Smith",
+      "lineage": [
+        "Jonny 5",
+        "Anton",
+        "Linda evals"
+      ],
+      "role": "Evidence-backed learning, shared memory and coordination",
+      "execution": "on-demand-codex"
+    },
+    "conker": {
+      "id": "app:planet:dc86c55c8ccdeb61c559fc6e:conker",
+      "name": "Agent Conker",
+      "role": "Explore, continue lessons and plan physical construction",
+      "execution": "on-demand-codex"
+    }
+  },
+  "communication": {
+    "reach": "all-registered-planets",
+    "affinity": {
+      "algorithm": "evidence-weighted-v1",
+      "weights": {
+        "dependencies": 0.45,
+        "languages": 0.35,
+        "topics": 0.2
+      },
+      "directDependencyScore": 1,
+      "preferred": [
+        {
+          "planet": "app:planet:6875c60c373b7a42dd1942d6",
+          "score": 0.369734,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:20742cfc6760e31ca9f51eb3",
+          "score": 0.346747,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:00fce42008a8ad623131479f",
+          "score": 0.336694,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:4f71f8e4e2d73f213be63c1b",
+          "score": 0.32985,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:e8cf310d4c93b100a7ea49c5",
+          "score": 0.326541,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:330101788e7189ce7ef28004",
+          "score": 0.323837,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:549d9e23a8e4fa9d0854c969",
+          "score": 0.323101,
+          "relationship": "related"
+        },
+        {
+          "planet": "app:planet:1690f2ba1a24e45fb9cac390",
+          "score": 0.322043,
+          "relationship": "related"
+        }
+      ]
+    },
+    "delivery": "durable-mailbox-with-explicit-acknowledgement"
+  },
+  "policy": {
+    "inference": "explicit-request-only",
+    "modelWorkspace": "read-only",
+    "maximumMessageCharacters": 8000,
+    "maximumBodyBytes": 65536,
+    "noAutomaticForwarding": true
+  }
+}
