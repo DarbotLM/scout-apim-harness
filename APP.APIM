@@ -4,9 +4,9 @@
   "version": "1.0.0",
   "managedBy": "APP.APIM",
   "planet": {
-    "id": "app:planet:dc86c55c8ccdeb61c559fc6e",
-    "repository": "dayour/scout-apim-harness",
-    "revision": "0749c395e259d62ee5bb711945ec439bfb6d3a71"
+    "id": "app:planet:e10e73e458ea130f268b2e72",
+    "repository": "DarbotLM/scout-apim-harness",
+    "revision": "70ee1c4560d2b26f0ba01ea87cf43dbda8a43ac0"
   },
   "app": {
     "kind": "self-hosted-app-and-api-gateway",
@@ -16,7 +16,7 @@
   },
   "team": {
     "darbot": {
-      "id": "app:planet:dc86c55c8ccdeb61c559fc6e:darbot",
+      "id": "app:planet:e10e73e458ea130f268b2e72:darbot",
       "name": "Darbot",
       "identity": "OG Agent Smith",
       "lineage": [
@@ -28,7 +28,7 @@
       "execution": "on-demand-codex"
     },
     "conker": {
-      "id": "app:planet:dc86c55c8ccdeb61c559fc6e:conker",
+      "id": "app:planet:e10e73e458ea130f268b2e72:conker",
       "name": "Agent Conker",
       "role": "Explore, continue lessons and plan physical construction",
       "execution": "on-demand-codex"
