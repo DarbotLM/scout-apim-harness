@@ -5,8 +5,7 @@
   "managedBy": "APP.APIM",
   "planet": {
     "id": "app:planet:e10e73e458ea130f268b2e72",
-    "repository": "DarbotLM/scout-apim-harness",
-    "revision": "70ee1c4560d2b26f0ba01ea87cf43dbda8a43ac0"
+    "repository": "DarbotLM/scout-apim-harness"
   },
   "app": {
     "kind": "self-hosted-app-and-api-gateway",
